@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer Pro | 2026 Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">Sort<span class="accent">Viz</span></h1>
+            
+            <div class="control-group">
+                <label>Algorithm</label>
+                <select id="algoSelect">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label>Array Size: <span id="sizeValue">25</span></label>
+                <input type="range" id="size" min="5" max="60" step="1" value="25">
+            </div>
+
+            <div class="control-group">
+                <label>Animation Speed</label>
+                <input type="range" id="speed" min="100" max="1000" step="10" value="700">
+            </div>
+            
+            <div class="control-group buttons">
+                <button class="btn-primary" id="newArrayBtn">New Array</button>
+                <button class="btn-success" id="playBtn">▶ Play</button>
+            </div>
+            
+            <div class="control-group">
+                <label>Navigation</label>
+                <div class="nav-wrapper">
+                    <button class="btn-nav" id="prevBtn">Prev</button>
+                    <button class="btn-nav" id="nextBtn">Next</button>
+                </div>
+                <span id="stepCounter" class="counter">Step: 0 / 0</span>
+            </div>
+
+            <div class="info-panel">
+                <h3 id="algoTitle">Bubble Sort</h3>
+                <p class="complexity" id="complexityLabel">O(n²)</p>
+                <div class="stats">
+                    Comparisons: <span id="compCount">0</span>
+                </div>
+            </div>
+        </aside>
+
+        <section class="visualizer-area">
+            <div class="visualizer-container" id="container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
